@@ -6,6 +6,11 @@ name: tt-snapshot
 description: "TikTok数据快照数据源（只读）：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.3
+display_name: "TikTok数据快照｜时点留档·涨粉回溯·版本对比·周期复盘"
+display_name_en: "TikTok Snapshot"
+description_zh: "TikTok数据快照数据源（只读，无需登录你的TikTok账号，不发布不点赞不评论，无风控封号问题）：把某个时点的TikTok公开数据固化成结构化JSON，供AI做月度存档、涨粉回溯、版本对比和周期复盘。\n\n三类取数：①关键词搜视频，可按相关度/最多点赞排序，叠加近1日/7日/30日/90日/180日时间窗；②博主作品抓取，支持最新/最热排序，看竞品更新节奏与爆款占比；③单条视频评论抓取，留存当期舆情样本做口碑对比。\n\n复盘打法：月初取基线快照，月末同参再取一次，用两份JSON做同比环比与内容结构对比；加 --save 可把日志留底。\n\n规模：按量单次最多10000条；包月搜索30/作品30/评论40，超限返回PLAN_LIMIT。仅需Node.js 16.14+与GUAIKEI_API_TOKEN。"
+description_en: "Read-only TikTok snapshot source, no login, no ban risk. Freezes public TikTok data as structured JSON so AI can build monthly archives, trace follower growth, compare versions and run period reviews.\n\nThree capabilities: 1) Keyword video search sorted by relevance or most liked, with 1/7/30/90/180-day windows. 2) Creator post listing sorted by newest or hottest, to track competitor cadence and hit rate. 3) Comment scraping on a single video to keep a sentiment sample for the period.\n\nReview recipe: take a baseline snapshot at month start, repeat with identical parameters at month end, then diff the two JSON files for period-over-period deltas. Add --save or GUAIKEI_ENABLE_LOG=1 to keep logs under tiktok-guaikei/logs/.\n\nScale: pay-as-you-go up to 10,000 items per call; monthly plans cap search at 30, posts at 30 and comments at 40, then PLAN_LIMIT. Needs Node.js 16.14+ and GUAIKEI_API_TOKEN."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     emoji: "🎵"
